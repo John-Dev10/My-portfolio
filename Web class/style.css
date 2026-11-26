@@ -1,0 +1,125 @@
+*{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box; 
+}
+
+/* .boy{
+    height: 100vh;
+    width: 100%;
+    border: solid purple;
+    margin: 0 auto;
+    background-attachment: fixed;
+    background: linear-gradient(to bottom right, blue 30%, yellow 20%, green 50%);
+    
+  
+} 
+
+section{
+    width: 100%;
+    height: 100vh;
+}
+
+h1{
+    border: 2px solid red;
+    display: none;
+}
+
+span{
+    display: inline-block;
+    border: 3px solid brown; */
+    
+
+.koala{
+    border: 1px solid red;
+    width: 100%;
+    height: 100vh;
+    
+    justify-content: center;
+    align-items: center;
+    background-color: brown;
+    font-size: 15px;
+    display: flex;
+    
+    
+}
+
+.koala-container{
+    /* border: 2px solid white; */
+    background-color: brown;
+    width: 95%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    
+}
+
+.container1{
+/* border: 2px solid red; */
+width: 32%;
+height: 50vh;
+background-color: brown;
+}
+
+.container2{
+/* border: 2px solid red; */
+width: 32%;
+height: 50vh;
+background-color: white;
+}
+
+.container3{
+/* border: 2px solid red; */
+width: 32%;
+height: 50vh;
+background-color: brown;
+}
+
+.container1 img{
+    width: 100%;
+    height: 50vh;
+    object-fit: fill;
+    
+    
+}
+
+.container3 img{
+        width: 100%;
+    height: 50vh;
+    object-fit: cover;
+    align-items: center;
+}
+
+
+/* .koala-container{
+    border: 2px solid white;
+    width: 95%;
+    height: 40vh;
+    background-color: white;
+    display: flexbox;
+    
+} */
+
+/* .koala-container1{
+    width: 32%;
+    height: 40vh;
+    display: flex;
+}
+
+.koala-container2{
+    width: 32%;
+    height: 40vh;
+    display: flex;
+}
+
+.koala-container3{
+    width: 32%;
+    height: 40vh;
+    display: flex;
+} */
+
+
+

@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+.image-container{
+    height: 90vh;
+    width: 70%;
+    margin: 40px auto;
+    /* border: 1px solid black; */
+    display:flex;
+    justify-content: end;
+    align-items: end;
+    
+   
+}
+
+ .image-holder{
+    /* border: 2px solid red; */
+    width: 50%;
+    height: 90vh;
+    
+    }
+
+    .image-holder img{
+        object-fit: cover;
+        width: 100%;
+        height: 90vh;
+    }
+
+    .shoe-container{
+        /* border: 2px solid red; */
+        width: 50%;
+        height: 90vh;
+        display: flex;
+        background-color: whitesmoke;
+        flex-wrap: wrap-reverse;
+    }
+
+    .shoes1{
+        /* border: 2px solid red; */
+        width: 50%;
+        height: 45vh;
+    }
+
+    .shoes2{
+        /* border: 2px solid red; */
+        width: 50%;
+        height: 45vh;
+    }
+
+    .shoes2 img{
+        object-fit: contain;
+        width: 100%;
+    }
+
+    .shoes3{
+        /* border: 2px solid red; */
+        width: 50%;
+        height: 45vh;
+    }
+
+    .shoes3 img{
+        object-fit: cover;
+        width: 100%;
+        height: 45.5vh;
+    }
+
+    .shoes4{
+        /* border: 2px solid red; */
+        width: 50%;
+        height: 45vh;
+    }
+
+    hr {
+    margin-top: 70px;
+    margin-bottom: 30px;
+    height: 8px;
+}
+
+    hr{
+    margin-top: 70px;
+    margin-bottom: 30px;
+
+}
+
+    h1{
+        font-size: 18px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+        font-weight: normal;
+    }
+
+    p{
+        font-weight: bold;
+        text-align: center;
+    }
+
+    /* Responsive design for phones */
+@media (max-width: 768px) {
+    .image-container {
+        width: 95%;
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        margin: 20px auto;
+    }
+
+    .shoe-container {
+        width: 100%;
+        height: auto;
+    }
+
+    .image-holder {
+        width: 100%;
+        height: auto;
+    }
+
+    .image-holder img {
+        width: 100%;
+        height: auto;
+    }
+    .shoe-container {
+        flex-wrap: wrap;
+    }
+
+    .shoes1,
+    .shoes2,
+    .shoes3,
+    .shoes4 {
+        width: 50%;
+        height: 45vw;
+    }
+
+    .shoes2 img,
+    .shoes3 img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    hr {
+        margin-top: 20px;
+        margin-bottom: 15px;
+        height: 4px;
+    }
+}
+
+     
+
+
+
+
+
+
+    
